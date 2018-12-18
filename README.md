@@ -34,7 +34,7 @@ G-Droid can browse the free F-Droid app-repository. It is an alternative client 
 * shows screenshots, completely, up-to-date and in the correct language
 * shows screenshots also when they are not in the fastlane structure
 * has a new and modern codebase and is easy to maintain
-* G-Droid is actively maintained (the F-Droid client is not any more)
+* G-Droid is actively maintained
 * many more to come (G-Droid is just a few weeks old) ...
 
 # Things that G-Droid can NOT do (yet) compared to F-Droid
