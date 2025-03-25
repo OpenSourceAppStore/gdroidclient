@@ -69,7 +69,7 @@ merge_trans:
     - GRADLE_FILE="app/build.gradle"
     - current_version_code=$(grep versionCode $GRADLE_FILE | awk '{print $2}')
     - current_version_name=$(grep versionName $GRADLE_FILE | awk '{print $2}' | tr -d '"')
-    - new_version_code=$((current_version_code + 1))
+    - new_version_code=$((current_version_code + 1000))
     - IFS='.' read -r major minor patch <<< "$current_version_name"
     - new_minor=$((minor + 1))
     - new_version_name="$major.$new_minor.$patch"
@@ -82,7 +82,7 @@ merge_trans:
 #    - echo "Updated to versionName: $new_version_name"
 #    - echo "Created tag: v$new_version_name"
     - git push --follow-tags origin master
-    - git push --tags
+#    - git push --tags
   rules:
     - if: '$CI_PIPELINE_SOURCE == "schedule"'
     
