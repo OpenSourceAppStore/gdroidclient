@@ -61,6 +61,7 @@ merge_trans:
     - git config --global user.email 'gdroidbot@abga.be'
     - git config --global user.name 'G-Droid Bot'    
     - git merge github/weblate
+    - git push --follow-tags origin master
 
   rules:
     - if: '$CI_PIPELINE_SOURCE == "schedule"'
