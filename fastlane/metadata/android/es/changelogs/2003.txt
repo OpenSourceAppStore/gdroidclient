@@ -1,0 +1,9 @@
+0.2.3
+  * Corrección de errores: se ha corregido un fallo al actualizar aplicaciones archivadas
+
+0.2.2
+  * Se han añadido métricas e indicadores de estrellas
+
+0.2.1
+  * Se ha añadido una animación de carga para las imágenes.
+  * Corrección de imágenes de gran tamaño en algunos dispositivos
