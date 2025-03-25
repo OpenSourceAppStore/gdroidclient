@@ -20,6 +20,8 @@ licensecheck:
     - apt-get --quiet install --yes licensecheck
     - ./licensecheck.sh
   stage: sanitychecks
+  rules:
+    - if: '$CI_PIPELINE_SOURCE != "schedule"'
 
 build_debug:
   script:
@@ -29,7 +31,9 @@ build_debug:
   artifacts:
     paths:
     - android/build/outputs/
-
+  rules:
+    - if: '$CI_PIPELINE_SOURCE != "schedule"'
+    
 build_release:
   script:
     - . ./scripts/setup-android-sdk.sh
@@ -38,6 +42,8 @@ build_release:
   artifacts:
     paths:
     - android/build/outputs/
+  rules:
+    - if: '$CI_PIPELINE_SOURCE != "schedule"'
 
 merge_trans:
   stage: scheduled
