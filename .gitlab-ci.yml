@@ -82,6 +82,7 @@ merge_trans:
 #    - echo "Updated to versionName: $new_version_name"
 #    - echo "Created tag: v$new_version_name"
     - git push --follow-tags origin master
+    - git push --tags
   rules:
     - if: '$CI_PIPELINE_SOURCE == "schedule"'
     
