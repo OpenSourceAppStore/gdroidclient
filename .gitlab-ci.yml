@@ -37,3 +37,9 @@ build_release:
   artifacts:
     paths:
     - android/build/outputs/
+
+merge_trans:
+  - script:
+    - git clone https://github.com/ar-/gdroidclient.git
+    - git checkout weblate
+    
