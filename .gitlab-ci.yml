@@ -3,6 +3,7 @@ image: openjdk:8-jdk
 stages:
   - sanitychecks
   - build
+  - scheduled
 
 cache:
   paths:
@@ -39,9 +40,11 @@ build_release:
     - android/build/outputs/
 
 merge_trans:
-  - script:
+  stage: scheduled
+  script:
+    - echo "This job runs only on a specific schedule."
     - git clone https://github.com/ar-/gdroidclient.git
     - git checkout weblate
-  - rules:
-    - only:
-      - schedules
+  rules:
+    - if: '$CI_PIPELINE_SOURCE == "schedule"'
+    
