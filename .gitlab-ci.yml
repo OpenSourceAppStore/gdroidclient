@@ -59,7 +59,8 @@ merge_trans:
 #    - git checkout master
     - git remote set-url origin https://gdroidbot:${CI_PUSH_TOKEN}@gitlab.com/gdroid/gdroidclient.git
     - git config --global user.email 'gdroidbot@abga.be'
-    - git config --global user.name 'G-Droid Bot'    - git merge github/weblate
+    - git config --global user.name 'G-Droid Bot'    
+    - git merge github/weblate
 
   rules:
     - if: '$CI_PIPELINE_SOURCE == "schedule"'
