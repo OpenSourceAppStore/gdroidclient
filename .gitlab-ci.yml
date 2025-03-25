@@ -65,7 +65,26 @@ merge_trans:
     - git merge github/weblate
     - git branch
     - git push --follow-tags origin master
+    - echo "Incrementing version..."
+    - GRADLE_FILE="app/build.gradle"
+    - current_version_code=$(grep versionCode $GRADLE_FILE | awk '{print $2}')
+    - current_version_name=$(grep versionName $GRADLE_FILE | awk '{print $2}' | tr -d '"')
+    - new_version_code=$((current_version_code + 1))
+    - IFS='.' read -r major minor patch <<< "$current_version_name"
+    - new_minor=$((minor + 1))
+    - new_version_name="$major.$new_minor.$patch"
+    - sed -i "s/versionCode $current_version_code/versionCode $new_version_code/" $GRADLE_FILE
+    - sed -i "s/versionName \"$current_version_name\"/versionName \"$new_version_name\"/" $GRADLE_FILE
+    - git commit -m "new version v$new_version_name"
+    - git tag "v$new_version_name"
+    - echo "Updated to versionCode: $new_version_code"
+    - echo "Updated to versionName: $new_version_name"
+    - echo "Created tag: v$new_version_name"
+    - git push --follow-tags origin master
 
   rules:
     - if: '$CI_PIPELINE_SOURCE == "schedule"'
     
+  stages:
+  - versioning
+
