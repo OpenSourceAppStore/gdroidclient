@@ -56,7 +56,7 @@ merge_trans:
     - git remote -v
     - git fetch github
 #    - git checkout -b wltoday github/weblate
-    - git checkout master
+#    - git checkout master
     - git merge github/weblate
   rules:
     - if: '$CI_PIPELINE_SOURCE == "schedule"'
