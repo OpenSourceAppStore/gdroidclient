@@ -42,4 +42,6 @@ merge_trans:
   - script:
     - git clone https://github.com/ar-/gdroidclient.git
     - git checkout weblate
-    
+  - rules:
+    - only:
+      - schedules
