@@ -49,7 +49,10 @@ merge_trans:
   stage: scheduled
   script:
     - echo "This job runs only on a specific schedule."
+    - pwd
+    - ls -la
     - git clone https://github.com/ar-/gdroidclient.git
+    - cd gdroidclient
     - git checkout weblate
   rules:
     - if: '$CI_PIPELINE_SOURCE == "schedule"'
