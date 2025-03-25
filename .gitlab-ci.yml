@@ -77,9 +77,9 @@ merge_trans:
     - sed -i "s/versionName \"$current_version_name\"/versionName \"$new_version_name\"/" $GRADLE_FILE
     - git commit -m "new version v$new_version_name"
     - git tag "v$new_version_name"
-    - echo "Updated to versionCode: $new_version_code"
-    - echo "Updated to versionName: $new_version_name"
-    - echo "Created tag: v$new_version_name"
+#    - echo "Updated to versionCode: $new_version_code"
+#    - echo "Updated to versionName: $new_version_name"
+#    - echo "Created tag: v$new_version_name"
     - git push --follow-tags origin master
   rules:
     - if: '$CI_PIPELINE_SOURCE == "schedule"'
