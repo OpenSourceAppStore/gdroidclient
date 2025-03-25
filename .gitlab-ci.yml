@@ -75,6 +75,7 @@ merge_trans:
     - new_version_name="$major.$new_minor.$patch"
     - sed -i "s/versionCode $current_version_code/versionCode $new_version_code/" $GRADLE_FILE
     - sed -i "s/versionName \"$current_version_name\"/versionName \"$new_version_name\"/" $GRADLE_FILE
+    - git diff
     - git commit -m "new version v$new_version_name"
     - git tag "v$new_version_name"
 #    - echo "Updated to versionCode: $new_version_code"
