@@ -59,8 +59,10 @@ merge_trans:
 #    - git checkout master
     - git remote set-url origin https://gdroidbot:${CI_PUSH_TOKEN}@gitlab.com/gdroid/gdroidclient.git
     - git config --global user.email 'gdroidbot@abga.be'
-    - git config --global user.name 'G-Droid Bot'    
+    - git config --global user.name 'G-Droid Bot'  
+    - git branch  
     - git merge github/weblate
+    - git branch
     - git push --follow-tags origin master
 
   rules:
