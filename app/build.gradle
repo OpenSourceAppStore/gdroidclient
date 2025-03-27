@@ -47,6 +47,10 @@ android {
         androidTest.assets.srcDirs += files("$projectDir/schemas".toString())
     }
     useLibrary 'org.apache.http.legacy'
+    compileOptions {
+        sourceCompatibility 1.8
+        targetCompatibility 1.8
+    }
 }
 
 dependencies {
