@@ -62,7 +62,7 @@ dependencies {
 
     //implementation "com.tonyodev.fetch2:fetch2:2.3.6"
     //implementation "com.tonyodev.fetch2okhttp:fetch2okhttp:2.3.6"
-    implementation "com.github.tonyofrancis.Fetch:fetch2:3.4.1"
+    implementation "com.github.tonyofrancis.Fetch:fetch2:2.3.6"
 
     // Glide
     implementation "com.squareup.okhttp3:okhttp:3.14.9"
