@@ -21,7 +21,7 @@ ANDROID_BUILD_TOOLS="26.0.3"
 ANDROID_SDK_TOOLS="24.4.1"
 
 echo Setting up Android SDK
-apt-get --quiet install --yes wget tar unzip lib32stdc++6 lib32z1
+apt-get --quiet install --yes wget tar unzip # lib32stdc++6 lib32z1
 wget --quiet --output-document=android-sdk.tgz https://dl.google.com/android/android-sdk_r${ANDROID_SDK_TOOLS}-linux.tgz
 tar --extract --gzip --file=android-sdk.tgz
 mkdir -p tmp
