@@ -1,4 +1,4 @@
-image: openjdk:17-jdk-focal
+image: openjdk:17-ea-17-jdk-buster
 
 stages:
   - sanitychecks
