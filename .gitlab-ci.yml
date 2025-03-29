@@ -11,7 +11,8 @@ cache:
   - tmp/.gradle/caches
 
 before_script:
-  - apt-get --quiet update --yes
+  - cat /etc/*release
+  - apt --quiet update --yes
   - export GRADLE_USER_HOME=`pwd`/tmp/.gradle
   - chmod +x ./gradlew
 
