@@ -27,8 +27,8 @@ android {
         applicationId "org.gdroid.gdroid"
         minSdkVersion 24
         targetSdkVersion 28
-        versionCode 18000
-        versionName "0.18.0"
+        versionCode 19000
+        versionName "0.19.0"
         testInstrumentationRunner "android.support.test.runner.AndroidJUnitRunner"
         vectorDrawables.useSupportLibrary = true
         javaCompileOptions {
