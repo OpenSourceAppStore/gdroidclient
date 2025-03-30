@@ -19,7 +19,6 @@
 apply plugin: 'com.android.application'
 
 android {
-    package "org.gdroid.gdroid"
     compileSdkVersion 28
     defaultConfig {
         applicationId "org.gdroid.gdroid"
