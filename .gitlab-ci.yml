@@ -13,6 +13,7 @@ cache:
 before_script:
   - cat /etc/*release
   - apt --quiet update --yes
+  - apt --quiet install git --yes
   - export GRADLE_USER_HOME=`pwd`/tmp/.gradle
   - chmod +x ./gradlew
 
